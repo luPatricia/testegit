@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f5f8ff;
+}
+/*header*/
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem 0 2rem;
+    background: #ffffff;
+    height: 4rem;
+    position: fixed;
+    width: 100%;
+    border-bottom: 1px solid #f5f8ff;
+    z-index: 1000;
+}
+
+.header > .left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.header > .left > a > img{
+    width: 100px;
+}
+
+.header > .left > .pesquisar{
+   display: none;
+}
+
+.header > .right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header > .right >ul{
+    display: none;
+   
+}
+.header > .right > .comecar{
+    width: 106.91px;
+    height: 37.91px;
+    font-size: 12px;
+    color: #F9FAFB;
+    background-color: #0f4eff;
+    padding: 8px 35px;
+    background-image: url(../img/do-utilizador\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: left 10px center ;
+    border: transparent;
+    border-radius: 8px;
+}
+
+.header > .right > .comecar:hover{
+    background-color: #053bd6;
+}
+
+
+
+
+/*form*/
+main{
+    background-color: #f5f8ff;
+    width: 100%;
+    height: auto;
+    padding: 5.5rem 1.7rem 4rem 4.5rem;
+    border-radius: 15px;
+}
+
+main > .form-login{
+    background-color: #ffffff;
+    width: 500px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 0rem 2rem 1rem 2rem;
+    border-radius: 15px;
+}
+
+main > .form-login > h2{
+    padding: 1.5rem 0;
+}
+
+
+main > .form-login > p{
+    font-size: 14px;
+    margin-bottom: 1rem;
+    color: #6b7280;
+}
+
+main > .form-login > .aluno-formador{
+    display: flex;
+    border: 1px solid #d1d5db;
+    padding: 2px;
+    border-radius: 10px;
+}
+
+main > .form-login > .aluno-formador > .aluno{
+    padding: 1rem 5.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #cbd5ff;
+    color: #0f4eff;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+main > .form-login > .aluno-formador > .formador{
+    padding: 1rem 5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+main > .form-login > label{
+    font-size: 14px;
+    padding: 0.5rem 0;
+    margin-top: 1rem;
+    color: #111827;
+}
+
+main > .form-login > input{
+  padding: 12px  ;
+  background-color: #F9FAFB;
+  border: 1px solid #d1d5db;
+  color:#6b7280;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+
+main > .form-login > button{
+    width: 80px;
+    padding: 1rem 6rem 1rem 1.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #5273ff;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    white-space: nowrap;
+}
+
+main > .form-login > button:hover{
+    background-color: #0f4eff;
+    cursor: pointer;
+}
+
+
+
+/* Menu*/
+.menu{
+    background-color: #ffffff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 0 2rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #f5f8ff;
+    z-index: 100;
+}
+
+.menu > ul{
+    display: flex;
+    list-style: none;
+    gap: 6.3rem;
+}
+
+.menu > ul >li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu > ul >li > a{
+    text-decoration: none;
+    color: #767676;
+}
+
+
+
+
+
+
+
+
+@media(min-width: 1024px){
+/*Header*/
+    .header{
+    height: 5rem;
+}
+.header > .left > .pesquisar{
+  display: block;
+  padding: 10px 10px 10px 40px;
+  background-image:url(../img/search.png);
+  background-repeat: no-repeat;
+  background-position: left 10px center;
+  width: 217.19px;
+  height: 49.9px;
+  background-color: #F9FAFB;
+  border: 1px solid #b1b1b1;
+  border-radius: 15px;
+  font-size: 15px;
+}
+
+.header > .right{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header > .right >ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+.header > .right > ul > li{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.header > .right > ul > li > a{
+    text-decoration: none;
+    color: #4f4f4f;
+}
+
+.header > .right > ul > li > a:hover{
+   color: #0f4eff;
+   cursor: pointer;
+
+}
+
+
+
+.header > .right > .comecar{
+    width: 106.91px;
+    height: 37.91px;
+    font-size: 12px;
+    color: #F9FAFB;
+    background-color: #0f4eff;
+    padding: 8px 35px;
+    background-image: url(../img/do-utilizador\ \(1\).png);
+    background-repeat: no-repeat;
+    background-position: left 10px center ;
+    border: transparent;
+    border-radius: 8px;
+}
+
+main{
+    background-color: #f5f8ff;
+    width: 100%;
+    height: auto;
+    padding: 120px 50px 20px 350px;
+    border-radius: 15px;
+}
+
+
+.menu{
+  display: none;
+}
+}

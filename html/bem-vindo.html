@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-vindo - Kubeta</title>
+    <link rel="stylesheet" href="../css/bem-vindo.css">
+    <style>
+        .welcome-container {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        .user-info {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .acoes {
+            margin-top: 20px;
+        }
+        .acoes button {
+            margin: 5px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            color: white;
+        }
+        .btn-secondary {
+            background-color: #6c757d;
+            color: white;
+        }
+        .btn-danger {
+            background-color: #dc3545;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="left">
+            <a href="https://kubeta.ao"><img src="../img/logo-black (1)Kubeta.webp" alt="Logo Kubeta"></a>
+            <input type="search" name="" id="" placeholder="Pesquisar" class="pesquisar">
+        </div>
+
+        <div class="right">
+            <ul>
+                <li>
+                    <a href="./inicio.html"><img src="../img/home.png" alt=""></a>
+                    <a href="./inicio.html" id="inicio">Início</a>
+                </li>
+                <li>
+                    <a href="./instituicoes.html"><img src="../img/graduation.png" alt=""></a>
+                    <a href="./instituicoes.html">Instituições</a>
+                </li>
+                <li>
+                    <a href=""><img src="../img/open-book.png" alt=""></a>
+                    <a href="">Biblioteca</a>
+                </li>
+                <li>
+                    <a href=""><img src="../img/bookmark.png" alt=""></a>
+                    <a href="">Adquiridos</a>
+                </li> 
+            </ul>
+            <button class="comecar" id="logoutBtn">Sair</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="welcome-container">
+            <h2>🎉 Bem-vindo à Kubeta!</h2>
+            <div class="user-info">
+                <h3 id="userName">Carregando informações...</h3>
+                <p id="userEmail"></p>
+                <p id="userTipo"></p>
+            </div>
+            <p>Você fez login com sucesso!</p>
+            
+            <div class="acoes">
+                <button class="btn-primary" onclick="window.location.href='./inicio.html'">Ir para Início</button>
+                <button class="btn-secondary" onclick="window.location.href='./instituicoes.html'">Ver Instituições</button>
+                <button class="btn-danger" id="logoutBtn2" onclick="window.location.href='./tela-login.html'">Sair da Conta</button>
+            </div>
+        </div>
+    </main>
+
+    <div class="menu">
+        <ul>
+            <li>
+                <a href="../html/instituicoes.html"><img src="../img/graduation (2).png" alt=""></a>
+                <a href="../html/instituicoes.html">Instituições</a>
+            </li>
+            <li>
+                <a href=""><img src="../img/open-book (1).png" alt=""></a>
+                <a href="">Biblioteca</a>
+            </li>
+            <li>
+                <a href=""><img src="../img/magnifying-glass (1).png" alt=""></a>
+                <a href="">Procurar</a>
+            </li>
+            <li>
+                <a href=""><img src="../img/bookmark (1).png" alt=""></a>
+                <a href="">Adquiridos</a>
+            </li> 
+        </ul>
+    </div>
+
+    <script src="../javascript/bem-vindo.js"></script>
+</body>
+</html>

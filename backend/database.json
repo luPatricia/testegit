@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1768593165552",
+    "nome": "marrrrrcia",
+    "email": "lioyrax@gmil.com",
+    "telefone": "900864566",
+    "senha": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+    "tipo": "aluno",
+    "dataCadastro": "2026-01-16T19:52:45.554Z"
+  },
+  {
+    "id": "1768593426920",
+    "nome": "Luisa Cardoso",
+    "email": "kaylucardoso@gmail.com",
+    "telefone": "96667777888",
+    "senha": "17756315ebd47b7110359fc7b168179bf6f2df3646fcc888bc8aa05c78b38ac1",
+    "tipo": "aluno",
+    "dataCadastro": "2026-01-16T19:57:06.920Z"
+  },
+  {
+    "id": "1768595504039",
+    "nome": "Luísa p",
+    "email": "llllllll@gmail.com",
+    "telefone": "988455666",
+    "senha": "9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd",
+    "tipo": "aluno",
+    "dataCadastro": "2026-01-16T20:31:44.039Z"
+  },
+  {
+    "id": "1768595993335",
+    "nome": "Luisa Cardoso",
+    "email": "lucardoso@gmail.com",
+    "telefone": "999666000",
+    "senha": "1df1854015e31ca286d015345eaff29a6c6073f70984a3a746823d4cac16b075",
+    "tipo": "aluno",
+    "dataCadastro": "2026-01-16T20:39:53.335Z"
+  },
+  {
+    "id": "1768596409818",
+    "nome": "sara",
+    "email": "sara@gmail.com",
+    "telefone": "977444555",
+    "senha": "9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd",
+    "tipo": "aluno",
+    "dataCadastro": "2026-01-16T20:46:49.818Z"
+  },
+  {
+    "id": "1768596811846",
+    "nome": "mara",
+    "email": "mara@gmail.com",
+    "telefone": "000999777",
+    "senha": "8588310a98676af6e22563c1559e1ae20f85950792bdcd0c8f334867c54581cd",
+    "tipo": "aluno",
+    "dataCadastro": "2026-01-16T20:53:31.848Z"
+  },
+  {
+    "id": "1768597079944",
+    "nome": "lu",
+    "email": "lu@gmail.com",
+    "telefone": "222333444",
+    "senha": "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414",
+    "tipo": "aluno",
+    "dataCadastro": "2026-01-16T20:57:59.944Z"
+  }
+]
