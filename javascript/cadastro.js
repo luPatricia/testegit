@@ -1,8 +1,8 @@
-// login.js
+
 document.addEventListener('DOMContentLoaded', function() {
     const formLogin = document.querySelector('.form-login');
     
-    // Verificar se há usuário salvo para lembrar
+    
     const lembrarLogin = localStorage.getItem('lembrar_login_kubeta');
     if (lembrarLogin === 'true') {
         const ultimoUsuario = localStorage.getItem('ultimo_usuario_kubeta');
@@ -26,17 +26,17 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
             
-            // Buscar usuários no LocalStorage
+            
             const usuarios = JSON.parse(localStorage.getItem('usuarios_kubeta')) || [];
             
-            // Encontrar usuário (pode ser email ou telefone)
+            
             const usuarioEncontrado = usuarios.find(user => {
                 return (user.email === usuarioInput || user.telefone === usuarioInput) && 
                        user.senha === senha;
             });
             
             if (usuarioEncontrado) {
-                // Salvar sessão no LocalStorage
+    
                 const sessao = {
                     id: usuarioEncontrado.id,
                     nome: usuarioEncontrado.nome,
@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 
                 localStorage.setItem('sessao_kubeta', JSON.stringify(sessao));
                 
-                // Salvar lembrança de login se marcado
+            
                 if (lembrarSenha) {
                     localStorage.setItem('lembrar_login_kubeta', 'true');
                     localStorage.setItem('ultimo_usuario_kubeta', usuarioInput);
@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     localStorage.removeItem('ultimo_usuario_kubeta');
                 }
                 
-                // Registrar histórico de logins
+            
                 const historicoLogin = JSON.parse(localStorage.getItem('historico_login_kubeta')) || [];
                 historicoLogin.push({
                     usuario: usuarioEncontrado.email,
@@ -67,14 +67,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 });
                 localStorage.setItem('historico_login_kubeta', JSON.stringify(historicoLogin));
                 
-                // Registrar login na API pública
+            
                 registrarNaAPI('login', {
                     usuario: usuarioEncontrado.email,
                     nome: usuarioEncontrado.nome,
                     tipo: usuarioEncontrado.tipo
                 });
                 
-                // Redirecionar para página bem-vindo
+                
                 alert('Login realizado com sucesso!');
                 window.location.href = './bem-vindo.html';
             } else {
@@ -84,7 +84,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// Função para registrar na API pública
+
 function registrarNaAPI(acao, dados) {
     fetch('https://jsonplaceholder.typicode.com/posts', {
         method: 'POST',
@@ -107,7 +107,7 @@ function registrarNaAPI(acao, dados) {
     });
 }
 
-// Função de validação (referenciada no HTML)
+
 function validacao() {
     const usuario = document.getElementById('usuario').value;
     const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
