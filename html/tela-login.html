@@ -7,10 +7,49 @@
     <link rel="stylesheet" href="../css/tela-login.css">
 </head>
 <body>
-      <form action="">
+
+    <header class="header">
+         <div class="left">
+             <a href="https://kubeta.ao"><img src="../img/logo-black (1)Kubeta.webp" alt=""></a>
+             <input type="search" name="" id="" placeholder="Pesquisar" class="pesquisar">
+         </div>
+
+         <div class="right">
+             <ul>
+                <li>
+                    <a href="./inicio.html" ><img src="../img/home.png" alt=""></a>
+                    <a href="./inicio.html" id="inicio">Início</a>
+                </li>
+
+                 <li>
+                    <a href="./instituicoes.html" id="instituicoes-img"><img src="../img/graduation.png" alt=""></a>
+                    <a href="./instituicoes.html" class="blue">Instituições</a>
+                </li>
+
+                 <li>
+                    <a href="" id="Biblioteca-img"><img src="../img/open-book.png" alt=""></a>
+                    <a href="" class="blue">Biblioteca</a>
+                </li>
+
+                 <li>
+                    <a href="" id="Adquiridos-img"><img src="../img/bookmark.png" alt=""></a>
+                    <a href="" class="blue">Adquiridos</a>
+                </li> 
+             </ul>
+
+            <button class="comecar">Começar</button>
+         </div>
+        
+     </header>
+
+
+      <main>
+        <form action="" class="form-login">
         <h2>Bem-vindo(a) a Kubeta</h2>
+
         <label for="">Usuário</label>
-        <input type="text" placeholder="Escreva email ou telefone">
+        <input type="text" placeholder="Escreva email ou telefone" onchange="validacao()" id="usuario">
+
         <label for="">Senha</label>
         <input type="password" placeholder="A sua senha" id="senha">
 
@@ -19,17 +58,17 @@
             <input type="checkbox" name="" id="">
             <p>Lembrar de mim</p>
            </div>
-
-           <a href="">Esqueceu a senha?</a>
+           <a href="">Esqueceu-se da senha?</a>
         </div>
         
-        <button>Entrar</button>
+        <button class="btn-entra" type="submit">Entrar</button>
 
         <div class="criar-conta">
-            <p>Não tem uma conta?<a href="">Criar conta</a></p>
+            <p>Não tem uma conta?<a href="./tela-cadastro.html">Criar conta</a></p>
         </div>
 
       </form>
+      </main>
 
       <div class="menu">
          <ul>
@@ -54,5 +93,6 @@
                 </li> 
              </ul>
      </div>
+     <script src="../javascript/login.js"></script>
 </body>
 </html>
