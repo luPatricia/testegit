@@ -106,7 +106,7 @@ function registrarNaAPI(acao, dados) {
     });
 }
 
-// Função de validação (referenciada no HTML)
+
 function validacao() {
     const usuario = document.getElementById('usuario').value;
     const regexEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
